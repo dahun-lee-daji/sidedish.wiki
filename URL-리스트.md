@@ -2,8 +2,8 @@
 | 번호 | 기능 | 메서드 | url | 설명/리턴|사용 가능 여부|
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |1| 카테고리별 반찬 목록 조회|GET|/dishes?category={category_id}|JSON| X |
-|2| 상세 반찬 조회|GET|/dishes/{dish_id}|Json| X |
-|3| 반찬 주문 하기|PUT|/dishes/{id}?count={num}|상태코드| X |
+|2| 상세 반찬 조회|GET|/dishes/{dish_id}|JSON| X |
+|3| 반찬 주문 하기|PUT|/dishes/{id}?count={num}|상태코드+body에 메세지| X |
 
 
 ## json 데이터 형태
