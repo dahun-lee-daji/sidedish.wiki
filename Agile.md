@@ -20,6 +20,7 @@
 1-9. 전체 섹션 정보 형식을 작성한다.  
 1-10. 네트워크 클래스를 작성한다.  
 1-11. 테스트를 위한 Mock네트워크 클래스를 작성한다.  
+1-12. 이미지를 병렬로 다운로드하는 메소드를 작성한다. ( GCDQueue or URLSession.Download Task 택 1 )  
 
 ## Story 2-x
 2-1. 상품 이름은 Navigation bar title에 표시한다.  
