@@ -10,28 +10,28 @@
 - 카테고리 조회
 ```
 [{
-    "category_id": "1",
+    "categoryId": "1",
     "name": "할인특가 세트상품",
     "dishes": [{
-        "dish_id": "H9881",
+        "dishId": "H9881",
         "image": "https://cdn.bmf.kr/_data/product/H9881/f2a7b4df359c850b1a9eb57e17ddf6fc.jpg",
         "alt": "[소중한식사] 경상도 한상차림",
         "delivery_type": ["새벽배송", "전국택배"],
         "title": "[소중한식사] 경상도 한상차림",
         "description": "경상도 명물 요리 세 가지를 한 상에!",
-        "n_price": "39,000",
-        "s_price": "31,200",
+        "normalPrice": "39,000",
+        "sellingPrice": "31,200",
         "badge": ["이벤트특가"]
       },
       {
-        "dish_id": "HDF4C",
+        "dishId": "HDF4C",
         "image": "https://cdn.bmf.kr/_data/product/HDF4C/954b78f9111bbef54ede9fdcdf1298d8.jpg",
         "alt": "[딩고] 시그니처 3종 SET",
-        "delivery_type": ["새벽배송", "전국택배"],
+        "deliveryType": ["새벽배송", "전국택배"],
         "title": "[딩고] 시그니처 3종 SET",
         "description": "오늘 저녁은 이상하게 안주빨을 세워보고 싶다!",
-        "n_price"": "32,800",
-        "s_price": "24,000",
+        "normalPrice"": "32,800",
+        "sellingPrice": "24,000",
         "badge": ["이벤트특가"]
       }]
 }]
@@ -41,16 +41,16 @@
 ```
 [{  
      "dish_detail": {  
-                       "dish_id": "H9881",
-                       "top_image": "https://cdn.bmf.kr/_data/product/H9881/910a01a81c49cb75414edb759237501f.jpg",
-                       "thumb_images": ["https://cdn.bmf.kr/_data/product/H9881/910a01a81c49cb75414edb759237501f.jpg", 
+                       "dishId": "H9881",
+                       "topImage": "https://cdn.bmf.kr/_data/product/H9881/910a01a81c49cb75414edb759237501f.jpg",
+                       "thumbImages": ["https://cdn.bmf.kr/_data/product/H9881/910a01a81c49cb75414edb759237501f.jpg", 
                                         "https://cdn.bmf.kr/_data/product/H9881/b776c59544b516a184d1363c2c802789.jpg"],
-                       "product_description": ""경상도 명물 요리 세 가지를 한 상에!",
+                       "productDescription": ""경상도 명물 요리 세 가지를 한 상에!",
                        "point": "312원",
-                       "delivery_info": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
-                       "delivery_fee": "2,500원 (40,000원 이상 구매 시 무료)",
+                       "deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
+                       "deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
                        "prices"": ["39,000", "31,200"],
-                       "detail_section": ["https://cdn.bmf.kr/_data/product/H9881/7fb1ddf1adeadc5410cecd79441f7b65.jpg", 
+                       "detailSection": ["https://cdn.bmf.kr/_data/product/H9881/7fb1ddf1adeadc5410cecd79441f7b65.jpg", 
                                           "https://cdn.bmf.kr/_data/product/H9881/cc2b4a61db410096db0e3c497096d63f.jpg"]
                
         }
