@@ -40,7 +40,7 @@
 - 반찬 상세 조회
 ```
 [{  
-     "dish_detail": {  
+     "dishDetail": {  
                        "dishId": "H9881",
                        "topImage": "https://cdn.bmf.kr/_data/product/H9881/910a01a81c49cb75414edb759237501f.jpg",
                        "thumbImages": ["https://cdn.bmf.kr/_data/product/H9881/910a01a81c49cb75414edb759237501f.jpg", 
