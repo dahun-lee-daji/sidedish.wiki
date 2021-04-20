@@ -1,6 +1,6 @@
 ### DB설계
 
-데이터베이스명은 `side-dish`로 한다.
+데이터베이스명은 `sidedish`로 한다.
 
 Category : dish = 1 : N 관계.
 
