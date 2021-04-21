@@ -515,7 +515,7 @@ category = `side`
 		"delivery_type": "새벽배송,전국택배",
 		"title":"[마샐미디쉬] 유자소스 연근무침 250g",
 		"description": "향긋한 유자향과 아삭한 연근",
-		"normalPrice": "6,500",
+		"normalPrice": "6500",
 		"sellingPrice":"",
 		"badge":""
 		},
@@ -526,7 +526,7 @@ category = `side`
 		"delivery_type": "새벽배송,전국택배",
 		"title":"[동네부엌] 쇠고기야채장조림 200g",
 		"description": "부드러운 고기부터 밥비벼먹기 딱좋은 국물까지",
-		"normalPrice": "7,400",
+		"normalPrice": "7400",
 		"sellingPrice":"",
 		"badge": ""
 		},
@@ -537,7 +537,7 @@ category = `side`
 		"delivery_type": "새벽배송,전국택배",
 		"title":"[소중한식사] 도라지초무침 150g",
 		"description": "새콤달콤 입맛 돋우는 자연의 향이 넘치는 도라지",
-		"normalPrice": "4,000",
+		"normalPrice": "4000",
 		"sellingPrice":"",
 		"badge": ""
 		},
@@ -548,7 +548,7 @@ category = `side`
 		"delivery_type": "새벽배송,전국택배",
 		"title":"[미노리키친] 일본식 우엉조림(킨피라고보) 80g",
 		"description": "한국식 우엉조림과는 다른 진한 감칠맛",
-		"normalPrice": "3,300",
+		"normalPrice": "3300",
 		"sellingPrice":"",
 		"badge": ""
 		},
@@ -559,7 +559,7 @@ category = `side`
 		"delivery_type": "새벽배송,전국택배",
 		"title":"[빅마마의밥친구] 갈치포무침 150g",
 		"description": "쉽게 접할수 없는 꼬순내가득 갈치포 무침",
-		"normalPrice": "7,000",
+		"normalPrice": "7000",
 		"sellingPrice":"",
 		"badge": ""
 		},
@@ -570,8 +570,8 @@ category = `side`
 		"delivery_type": "새벽배송,전국택배",
 		"title":"[마더앤찬] 명란치즈계란말이 230g",
 		"description": "아이반찬으로 최고 계란말이!",
-		"normalPrice": "4,300",
-		"sellingPrice":"3,870",
+		"normalPrice": "4300",
+		"sellingPrice":"3870",
 		"badge": "이벤트특가"
 		},
 		{
@@ -581,7 +581,7 @@ category = `side`
 		"delivery_type": "새벽배송,전국택배",
 		"title":"[옹가솜씨] 달걀곤약조림 330g",
 		"description": "칼로리 부담 쭉쭉 내린",
-		"normalPrice": "5,800",
+		"normalPrice": "5800",
 		"sellingPrice":"",
 		"badge": ""
 		},
@@ -592,7 +592,7 @@ category = `side`
 		"delivery_type": "새벽배송,전국택배",
 		"title":"[너의반찬] 미소된장 고추무침 200g",
 		"description": "고소한 양념 때문에 손이 자꾸 가요",
-		"normalPrice": "4,500",
+		"normalPrice": "4500",
 		"sellingPrice":"",
 		"badge": ""
 		}]
@@ -608,10 +608,10 @@ category = `side`
                        "topImage": "https://image.greating.co.kr/IL/item/202012/23/B_F3C9E7C6B6864828BB5706A7867D49C2.jpg",
                        "thumbImages":"https://image.greating.co.kr/IL/item/202012/23/B_048130C3FCC9495E9769CE8D461C23BE.jpg,https://image.greating.co.kr/IL/item/202012/23/B_68C8CD7148134BA7A71D3C6625A0B091.jpg,https://image.greating.co.kr/IL/item/202012/23/B_54A2B37E9B894B2BB637AE9F919D5BBA.jpg",
                        "productDescription": "향긋한 유자향과 아삭한 연근",
-                       "point": "65원",
+                       "point": "65",
                        "deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
                        "deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
-                       "normalPrice": "6,500",
+                       "normalPrice": "6500",
                        "sellingPrice": "",
                        "detailSection":"https://image.greating.co.kr/IL/item/202102/01/0FE926B76EE9410B96E56A77B02CC075.png"
         }
@@ -625,10 +625,10 @@ category = `side`
                        "topImage": "https://image.greating.co.kr/IL/item/202012/01/B_7429B7D25A194E4D9DA5CEE8C93FDD3D.jpg",
                        "thumbImages":"https://image.greating.co.kr/IL/item/202006/28/B_D4391775D6094B7BA72353B605BA19A4.png,https://image.greating.co.kr/IL/item/202006/28/B_6D557991DD574A349A957FAF25855751.jpg",
                        "productDescription": "부드러운 고기부터 밥비벼먹기 딱좋은 국물까지",
-                       "point": "74원",
+                       "point": "74",
                        "deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
                        "deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
-                       "normalPrice": "7,400",
+                       "normalPrice": "7400",
                        "sellingPrice": "",
                        "detailSection":"https://image.greating.co.kr/IL/item/202003/26/13F05BE48A1D45DE8D2A267D703F9778.jpg"
         }
@@ -642,10 +642,10 @@ category = `side`
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/4cfd1954861ebd18b5b53e558a8e902e.jpg",
                        "thumbImages":"http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/202007/1594689092965.jpg,http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/201904/1554361235759.jpg",
                        "productDescription": "새콤달콤 입맛 돋우는",
-                       "point": "40원",
+                       "point": "40",
                        "deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
                        "deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
-                       "normalPrice": "4,000",
+                       "normalPrice": "4000",
                        "sellingPrice": "",
                        "detailSection":"http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/201904/1554361245704.jpg"
         }
@@ -659,10 +659,10 @@ category = `side`
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/detail/H602F/c8c8045696b4692107ef28c8b445ca42.jpg",
                        "thumbImages":"http://public.codesquad.kr/jk/storeapp/data/detail/H602F/c8c8045696b4692107ef28c8b445ca42.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H602F/edc6bae2e2663f05b4e8eb5a2b95d68f.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H602F/c935f5913dc66b11ebceeef85485c438.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H602F/7c1e24867611394f04b37d05593e21ba.jpg ",
                        "productDescription": "한국식 우엉조림과는 다른 진한 감칠맛",
-                       "point": "33원",
+                       "point": "33",
                        "deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
                        "deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
-                       "normalPrice": "3,300",
+                       "normalPrice": "3300",
                        "sellingPrice": "",
                        "detailSection":"http://public.codesquad.kr/jk/storeapp/data/detail/H602F/670e7deefe1d84a4f4e058655fbd4d7c.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H602F/1898cda038e92454395b8ffca8cd4393.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H602F/49516d302dad870fbdd75cf98a01eae4.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H602F/c1bb6fe4f72fcea27ea989ae48c61c86.jpg"
         }
@@ -676,10 +676,10 @@ category = `side`
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/d0b5d2be962947d9534e2140d1b34b2d.jpg",
                        "thumbImages":"https://cdn.imweb.me/upload/S201811205bf3901253bba/7585ad1735dd7.jpg,https://cdn.imweb.me/upload/S201811205bf3901253bba/5c0233ee0a1c9.jpg",
                        "productDescription": "쉽게 접할수 없는 꼬순내가득 갈치포 무침",
-                       "point": "70원",
+                       "point": "70",
                        "deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
                        "deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
-                       "normalPrice": "7,000",
+                       "normalPrice": "7000",
                        "sellingPrice": "",
                        "detailSection":"http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/202104/1617666438656.jpg"       
         }
@@ -693,10 +693,10 @@ category = `side`
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/detail/H0FC6/43c38eeffa556554c9b06301eb3e85b2.jpg",
                        "thumbImages": "http://public.codesquad.kr/jk/storeapp/data/detail/H0FC6/43c38eeffa556554c9b06301eb3e85b2.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H0FC6/92f556b605c4a84813070d7214c4f336.jpg",
                        "productDescription": "밥반찬은 물론 안주로도 잘 어울려요 :-)",
-                       "point": "39원",
+                       "point": "39",
                        "deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [월 · 화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
                        "deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
-                       "normalPrice": "3,900",
+                       "normalPrice": "3900",
                        "sellingPrice": "",
                        "detailSection":"http://public.codesquad.kr/jk/storeapp/data/detail/H0FC6/341b8605fa224ec1808c4f169097d170.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H0FC6/0228d4cb660a3cca06952917bd024dcb.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H0FC6/e027227f61a93b6473e8c4bbd5c3de74.jpg"
         }
@@ -710,10 +710,10 @@ category = `side`
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/757878b14ee5a8d5af905c154fc38f01.jpg",
                        "thumbImages":"http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/202009/1601272240210.jpg,http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/202009/1601272252211.jpg",
                        "productDescription": "칼로리 부담 쭉쭉 내린",
-                       "point": "58원",
+                       "point": "58",
                        "deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [월 · 화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
                        "deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
-                       "normalPrice": "5,800",
+                       "normalPrice": "5800",
                        "sellingPrice": "",
                        "detailSection":"http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/202009/1601272269416.jpg"
         }
@@ -727,10 +727,10 @@ category = `side`
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/043cf496f07899e7515f761e29d1ffa9.jpg",
                        "thumbImages":"http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/202007/1594964905193.jpg",
                        "productDescription": "고소한 양념 때문에 손이 자꾸 가요",
-                       "point": "45원",
+                       "point": "45",
                        "deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
                        "deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
-                       "normalPrice": "4,500",
+                       "normalPrice": "4500",
                        "sellingPrice": "",
                        "detailSection":"http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/201901/1546906055641.jpg"
         }
