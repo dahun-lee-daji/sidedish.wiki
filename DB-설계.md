@@ -2,9 +2,12 @@
 
 데이터베이스명은 `sidedish`로 한다.
 
-Category : dish = 1 : N 관계.
+![sidedish erd](https://user-images.githubusercontent.com/73640185/115662735-5e65ce80-a37a-11eb-926b-f4e9fefca24f.png)
 
-dish : dish_detail = 1 : 1 관계.
+
+Categories : dish = 1 : N 관계.
+
+dishes : dish_detail = 1 : 1 관계.
 
 - Category 테이블
   - id : 1, 2 ,..
