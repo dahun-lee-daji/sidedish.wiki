@@ -2,7 +2,7 @@
 
 데이터베이스명은 `sidedish`로 한다.
 
-![123](https://user-images.githubusercontent.com/73640185/115678813-e2c14d00-a38c-11eb-83ab-4b784309a6a0.png)
+![진짜 db](https://user-images.githubusercontent.com/73640185/115680883-f1106880-a38e-11eb-9ef2-2ac7b9caba8b.png)
 
 category : dish = 1 : N 관계.
 
