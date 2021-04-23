@@ -453,8 +453,8 @@ category = `soup`
                        "point": "144",
                        "deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [월 · 화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
                        "deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
-                       "normalPrice": "14400",
-                       "sellingPrice": "",
+                       "normalPrice": "18000",
+                       "sellingPrice": "14400",
                        "detailSection": "http://public.codesquad.kr/jk/storeapp/data/ae571e13d18fd4f0f40d685d2c8fe8f1.jpg"
         }
 }]
@@ -469,7 +469,7 @@ category = `soup`
 "http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/2ad963a9f63d371826748c852a0025c3.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/f945d8ac1dccc3f931bcaf35de5de582.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/bacb0b8186371bfafbd92dbeec718e13.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/b96b02e9a956c6d5ad1e10eb14ba81e0.jpg"
 ,
                        "productDescription": "제주3대해장국 맛집의 인기메뉴",
-                       "point": "44원",
+                       "point": "44",
                        "deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [월 · 화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
                        "deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
                        "normalPrice": "5900",
@@ -491,7 +491,7 @@ category = `soup`
                        "deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [월 · 화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
                        "deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
                        "normalPrice": "7000",
-                       "sellingPrice": "",
+                       "sellingPrice": "6300",
                        "detailSection": "http://public.codesquad.kr/jk/storeapp/data/2416b58044d49f0d3a24256f8e76163b.jpg"
         }
 }]
@@ -641,7 +641,7 @@ category = `side`
                        "dishId": "H8EA5",
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/4cfd1954861ebd18b5b53e558a8e902e.jpg",
                        "thumbImages":"http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/202007/1594689092965.jpg,http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/201904/1554361235759.jpg",
-                       "productDescription": "새콤달콤 입맛 돋우는",
+                       "productDescription": "새콤달콤 입맛 돋우는 자연의 향이 넘치는 도라지",
                        "point": "40",
                        "deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
                        "deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
@@ -657,7 +657,7 @@ category = `side`
      "dishDetail": {  
                         "dishId": "H602F",
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/detail/H602F/c8c8045696b4692107ef28c8b445ca42.jpg",
-                       "thumbImages":"http://public.codesquad.kr/jk/storeapp/data/detail/H602F/c8c8045696b4692107ef28c8b445ca42.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H602F/edc6bae2e2663f05b4e8eb5a2b95d68f.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H602F/c935f5913dc66b11ebceeef85485c438.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H602F/7c1e24867611394f04b37d05593e21ba.jpg ",
+                       "thumbImages":"http://public.codesquad.kr/jk/storeapp/data/detail/H602F/c8c8045696b4692107ef28c8b445ca42.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H602F/edc6bae2e2663f05b4e8eb5a2b95d68f.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H602F/c935f5913dc66b11ebceeef85485c438.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H602F/7c1e24867611394f04b37d05593e21ba.jpg",
                        "productDescription": "한국식 우엉조림과는 다른 진한 감칠맛",
                        "point": "33",
                        "deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
