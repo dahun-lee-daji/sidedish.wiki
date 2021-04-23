@@ -184,11 +184,11 @@ category = `main`
                        "thumbImages": 
 "http://public.codesquad.kr/jk/storeapp/data/0221110ead70dfd455e40703bbdd6252.jpg",
                        "productDescription": "큼지막하고 살집 많은 동태 한 마리로 만든 코다리구이입니다.",
-                       "point": "75",
+                       "point": "67",
                        "deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [월 · 화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
                        "deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
                        "normalPrice": "7500",
-                       "sellingPrice": "",
+                       "sellingPrice": "6750",
                        "detailSection": "http://public.codesquad.kr/jk/storeapp/data/0221110ead70dfd455e40703bbdd6252.jpg"
         }
 }]
