@@ -147,7 +147,7 @@ iOS단에 넘겨 주는 json 형식은 기존과 동일)
     	"deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [월 · 화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
     	"detailSection": "http://public.codesquad.kr/jk/storeapp/data/2455226945d52f5aefd51f35d663bb16.jpg",
-    	"stock": "10",
+    	"stock": 10,
     	"point": "62"
       },
       {
@@ -167,7 +167,7 @@ iOS단에 넘겨 주는 json 형식은 기존과 동일)
     	"deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
     	"detailSection": "http://public.codesquad.kr/jk/storeapp/data/bc3b777115e8377a48c7bd762fe5fdc9.jpg",
-    	"stock": "10",
+    	"stock": 10,
     	"point": "50"
       }          
 ]
