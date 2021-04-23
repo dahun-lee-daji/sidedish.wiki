@@ -1,7 +1,9 @@
+json 데이터 합치기 
+
 DB구조를 변경해 JSON 데이터 구조도 변경하기로.
 
-(❗ POST API로 DB에 데이터를 삽입하기 위한 json 데이터임 ❗   
- iOS단에 넘겨 주는 json 형식은 기존과 동일)
+(❗ POST API로 DB에 데이터를 삽입하기 위한 json임. 
+iOS단에 넘겨 주는 json 형식은 기존과 동일)
 
 ### 메인반찬(1) - 모두가 좋아하는 든든한 메인요리
 
@@ -25,7 +27,7 @@ DB구조를 변경해 JSON 데이터 구조도 변경하기로.
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
     	"detailSection": 
 "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/9c2c53b40a11b79c90549a058c2da4b7.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/70b0c77d3ef5cdd6269588685bbefe43.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/72f1049b047f65f42a267d5bbd1e6204.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/768afd17faa8bf3461b8160ba0aa26bf.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/95816f09d3294641f2e0feacaa739991.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/2450219a4686d9d6d579fc04020929b4.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/4971475295545ec336c9479fabb25364.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/a8c434715709fe855f3ea1554ec362b6.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/b2b3d0d2107ab91b16e0eb804cd84bc9.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/c0dd6887c9d9368604fc70d7fc3c4598.jpg",
-    	"stock": "10",
+    	"stock": 10,
     	"point": "52"
 		},
       {
@@ -44,8 +46,8 @@ DB구조를 변경해 JSON 데이터 구조도 변경하기로.
     	"productDescription": "편식하는 아이도 좋아하는 건강한 연근조림",
     	"deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
-    	"detailSection": "http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/9bd9158fb5ffbc46708b7928ee50708e.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/5f73c5c80b62ef63c8a8eecefe32fc29.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/9bd9158fb5ffbc46708b7928ee50708e.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/0253cdebc4972fefd6b94458024fe765.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/3299da0677b50c8c519adc0335271c49.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/0642265b65dcc2490ab164ff428cbfe2.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/695683493c1ae475a175475f50d3259f.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/c8f9bed4f5c07585b869e3d171904a93.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/d2e3274c95c832bc9bfbcebbd548f61b.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/d9e4fa00652483d74b46317d38159a2f.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/d7799b67683128642453f9e2b4c8ce84.jpg",
-    	"stock": "10",
+    	"detailSection": "http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/9bd9158fb5ffbc46708b7928ee50708e.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/5f73c5c80b62ef63c8a8eecefe32fc29.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/9bd9158fb5ffbc46708b7928ee50708e.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/0253cdebc4972fefd6b94458024fe765.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/3299da0677b50c8c519adc0335271c49.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/0642265b65dcc2490ab164ff428cbfe2.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/695683493c1ae475a175475f50d3259f.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/c8f9bed4f5c07585b869e3d171904a93.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/d2e3274c95c832bc9bfbcebbd548f61b.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/d9e4fa00652483d74b46317d38159a2f.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/d7799b67683128642453f9e2b4c8ce84.jpg",
+    	"stock": 10,
     	"point": "55"
       },
       {
@@ -65,7 +67,7 @@ DB구조를 변경해 JSON 데이터 구조도 변경하기로.
     	"deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
     	"detailSection": "",
-    	"stock": "10",
+    	"stock": 10,
     	"point": "63"
       },
       {
@@ -85,7 +87,7 @@ DB구조를 변경해 JSON 데이터 구조도 변경하기로.
     	"deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [월 · 화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
     	"detailSection": "http://public.codesquad.kr/jk/storeapp/data/b6beada6b89af950289003d929936d9c.jpg",
-    	"stock": "10",
+    	"stock": 10,
     	"point": "58"
       },
       {
@@ -105,7 +107,7 @@ DB구조를 변경해 JSON 데이터 구조도 변경하기로.
     	"deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [월 · 화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
     	"detailSection": "http://public.codesquad.kr/jk/storeapp/data/0221110ead70dfd455e40703bbdd6252.jpg",
-    	"stock": "10",
+    	"stock": 10,
     	"point": "67"
       },
       {
@@ -125,7 +127,7 @@ DB구조를 변경해 JSON 데이터 구조도 변경하기로.
     	"deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
     	"detailSection": "http://public.codesquad.kr/jk/storeapp/data/385f4106ac26f6e4fe7c640714f405a5.jpg",
-    	"stock": "10",
+    	"stock": 10,
     	"point": "46"
       },
       {
@@ -193,7 +195,7 @@ DB구조를 변경해 JSON 데이터 구조도 변경하기로.
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
     	"detailSection": 
 "http://public.codesquad.kr/jk/storeapp/data/d1fccf125f0a78113d0e06cb888f2e74.jpg",
-    	"stock": "10",
+    	"stock": 10,
     	"point": "142"
 		},
       {
@@ -213,7 +215,7 @@ DB구조를 변경해 JSON 데이터 구조도 변경하기로.
     	"deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
     	"detailSection": "http://public.codesquad.kr/jk/storeapp/data/c069bc32cb37727c59e1f0c2839311a0.jpg",
-    	"stock": "10",
+    	"stock": 10,
     	"point": "100"
       },
       {
@@ -233,7 +235,7 @@ DB구조를 변경해 JSON 데이터 구조도 변경하기로.
     	"deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
     	"detailSection": "http://public.codesquad.kr/jk/storeapp/data/f31fc3f5828c27ff60e4cf89a862d31c.jpg",
-    	"stock": "10",
+    	"stock": 10,
     	"point": "140"
       },
       {
@@ -253,7 +255,7 @@ DB구조를 변경해 JSON 데이터 구조도 변경하기로.
     	"deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [월 · 화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
     	"detailSection": "http://public.codesquad.kr/jk/storeapp/data/6edbb16da52708e8533b85fbf743f882.jpg",
-    	"stock": "10",
+    	"stock": 10,
     	"point": "43"
       },
       {
@@ -273,7 +275,7 @@ DB구조를 변경해 JSON 데이터 구조도 변경하기로.
     	"deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [월 · 화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
     	"detailSection": "http://public.codesquad.kr/jk/storeapp/data/detail/HAA47/edd7a54096d6df1b8bc8b318cea0191c.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HAA47/fb8e6e21faa8284021c1b1c7a1ae1281.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HAA47/36a0566d2fb69a4bcea946727181836d.jpg",
-    	"stock": "10",
+    	"stock": 10,
     	"point": "100"
       },
       {
@@ -293,7 +295,7 @@ DB구조를 변경해 JSON 데이터 구조도 변경하기로.
     	"deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [월 · 화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
     	"detailSection": "http://public.codesquad.kr/jk/storeapp/data/ae571e13d18fd4f0f40d685d2c8fe8f1.jpg",
-    	"stock": "10",
+    	"stock": 10,
     	"point": "144"
       },
       {
@@ -313,7 +315,7 @@ DB구조를 변경해 JSON 데이터 구조도 변경하기로.
     	"deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [월 · 화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
     	"detailSection": "http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/3d67aabd2751620367e1d1ac3e3d7ef2.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/855b42b4e80162e6930f06aa80bd1272.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/1966de56cf138639d5d50d4bf2db8e72.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/b3dd54082745d1188f3a6e582e7cd993.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/4a6fd1fd1116c14aa6aef5e6851ab6a9.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/7e12275d669102d0269278a7c91ab49d.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/ab34ea3755f59a21662266eb62b7bc4b.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/b0a70ff59a3b5360b6246b507693c4d4.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/dc772923b4a2e053f1baf68fa28a48ee.jpg",
-    	"stock": "10",
+    	"stock": 10,
     	"point": "44"
       },
       {
@@ -333,7 +335,7 @@ DB구조를 변경해 JSON 데이터 구조도 변경하기로.
     	"deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [월 · 화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
     	"detailSection": "http://public.codesquad.kr/jk/storeapp/data/2416b58044d49f0d3a24256f8e76163b.jpg",
-    	"stock": "10",
+    	"stock": 10,
     	"point": "63"
       }          
 ]
@@ -361,7 +363,7 @@ DB구조를 변경해 JSON 데이터 구조도 변경하기로.
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
     	"detailSection": 
 "https://image.greating.co.kr/IL/item/202102/01/0FE926B76EE9410B96E56A77B02CC075.png",
-    	"stock": "10",
+    	"stock": 10,
     	"point": "65"
 		},
       {
@@ -381,7 +383,7 @@ DB구조를 변경해 JSON 데이터 구조도 변경하기로.
     	"deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
     	"detailSection": "https://image.greating.co.kr/IL/item/202003/26/13F05BE48A1D45DE8D2A267D703F9778.jpg",
-    	"stock": "10",
+    	"stock": 10,
     	"point": "74"
       },
       {
@@ -401,7 +403,7 @@ DB구조를 변경해 JSON 데이터 구조도 변경하기로.
     	"deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
     	"detailSection": "http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/201904/1554361245704.jpg",
-    	"stock": "10",
+    	"stock": 10,
     	"point": "40"
       },
       {
@@ -421,7 +423,7 @@ DB구조를 변경해 JSON 데이터 구조도 변경하기로.
     	"deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
     	"detailSection": "http://public.codesquad.kr/jk/storeapp/data/detail/H602F/670e7deefe1d84a4f4e058655fbd4d7c.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H602F/1898cda038e92454395b8ffca8cd4393.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H602F/49516d302dad870fbdd75cf98a01eae4.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H602F/c1bb6fe4f72fcea27ea989ae48c61c86.jpg",
-    	"stock": "10",
+    	"stock": 10,
     	"point": "33"
       },
       {
@@ -441,7 +443,7 @@ DB구조를 변경해 JSON 데이터 구조도 변경하기로.
     	"deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
     	"detailSection": "http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/202104/1617666438656.jpg",
-    	"stock": "10",
+    	"stock": 10,
     	"point": "70"
       },
       {
@@ -461,7 +463,7 @@ DB구조를 변경해 JSON 데이터 구조도 변경하기로.
     	"deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [월 · 화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
     	"detailSection": "http://public.codesquad.kr/jk/storeapp/data/detail/H0FC6/341b8605fa224ec1808c4f169097d170.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H0FC6/0228d4cb660a3cca06952917bd024dcb.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H0FC6/e027227f61a93b6473e8c4bbd5c3de74.jpg",
-    	"stock": "10",
+    	"stock": 10,
     	"point": "39"
       },
       {
@@ -481,7 +483,7 @@ DB구조를 변경해 JSON 데이터 구조도 변경하기로.
     	"deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [월 · 화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
     	"detailSection": "http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/202009/1601272269416.jpg",
-    	"stock": "10",
+    	"stock": 10,
     	"point": "58"
       },
       {
@@ -501,7 +503,7 @@ DB구조를 변경해 JSON 데이터 구조도 변경하기로.
     	"deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
     	"detailSection": "http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/201901/1546906055641.jpg",
-    	"stock": "10",
+    	"stock": 10,
     	"point": "45"
       }          
 ]
