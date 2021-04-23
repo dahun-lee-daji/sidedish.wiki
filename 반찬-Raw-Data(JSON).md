@@ -436,8 +436,8 @@ category = `soup`
                        "point": "100원",
                        "deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [월 · 화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
                        "deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
-                       "normalPrice": "10000",
-                       "sellingPrice": "",
+                       "normalPrice": "19800",
+                       "sellingPrice": "10000",
                        "detailSection": "http://public.codesquad.kr/jk/storeapp/data/detail/HAA47/edd7a54096d6df1b8bc8b318cea0191c.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HAA47/fb8e6e21faa8284021c1b1c7a1ae1281.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HAA47/36a0566d2fb69a4bcea946727181836d.jpg"          
         }
 }]
