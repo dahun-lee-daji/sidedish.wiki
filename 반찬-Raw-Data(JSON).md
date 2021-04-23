@@ -487,7 +487,7 @@ category = `soup`
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/2416b58044d49f0d3a24256f8e76163b.jpg",
                        "thumbImages":"http://public.codesquad.kr/jk/storeapp/data/2416b58044d49f0d3a24256f8e76163b.jpg",
                        "productDescription": "간간한 저염명란과 고소한 감자가 조화로운 국이에요",
-                       "point": "70",
+                       "point": "63",
                        "deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [월 · 화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
                        "deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
                        "normalPrice": "7000",
