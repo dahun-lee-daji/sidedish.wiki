@@ -66,7 +66,7 @@ iOS단에 넘겨 주는 json 형식은 기존과 동일)
     	"productDescription": "매콤새콤달콤, 반찬으로도 안주로도 좋은",
     	"deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
     	"deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
-    	"detailSection": "",
+    	"detailSection": "http://public.codesquad.kr/jk/storeapp/data/cad8eee316cf7151e07638aa57b32a9d.jpg",
     	"stock": 10,
     	"point": "63"
       },
