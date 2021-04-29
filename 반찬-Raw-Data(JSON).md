@@ -122,8 +122,7 @@ category = `main`
 ```
 
 ```json
-[{  
-     "dishDetail": {  
+{   
                        "dishId": "HDF73",
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/0f95f44ea8e2e7930321def493753a48.jpg",
                        "thumbImages": 
@@ -135,13 +134,11 @@ category = `main`
                        "normalPrice": "5500",
                        "sellingPrice": "",
                        "detailSection": "http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/9bd9158fb5ffbc46708b7928ee50708e.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/5f73c5c80b62ef63c8a8eecefe32fc29.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/9bd9158fb5ffbc46708b7928ee50708e.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/0253cdebc4972fefd6b94458024fe765.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/3299da0677b50c8c519adc0335271c49.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/0642265b65dcc2490ab164ff428cbfe2.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/695683493c1ae475a175475f50d3259f.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/c8f9bed4f5c07585b869e3d171904a93.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/d2e3274c95c832bc9bfbcebbd548f61b.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/d9e4fa00652483d74b46317d38159a2f.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/d7799b67683128642453f9e2b4c8ce84.jpg"
-        }
-}]
+}
 ```
 
 ```json
-[{  
-     "dishDetail": {  
+{   
                        "dishId": "HF778",
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/cad8eee316cf7151e07638aa57b32a9d.jpg",
                        "thumbImages": 
@@ -153,13 +150,11 @@ category = `main`
                        "normalPrice": "7000",
                        "sellingPrice": "6300",
                        "detailSection": "http://public.codesquad.kr/jk/storeapp/data/cad8eee316cf7151e07638aa57b32a9d.jpg"
-        }
-}]
+}
 ```
 
 ```json
-[{  
-     "dishDetail": {  
+{   
                        "dishId": "HFB53",
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/b6beada6b89af950289003d929936d9c.jpg",
                        "thumbImages": 
@@ -171,13 +166,11 @@ category = `main`
                        "normalPrice": "5800",
                        "sellingPrice": "",
                        "detailSection": "http://public.codesquad.kr/jk/storeapp/data/b6beada6b89af950289003d929936d9c.jpg"
-        }
-}]
+}
 ```
 
 ```json
-[{  
-     "dishDetail": {  
+{  
                        "dishId": "H077F",
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/0221110ead70dfd455e40703bbdd6252.jpg",
                        "thumbImages": 
@@ -189,13 +182,11 @@ category = `main`
                        "normalPrice": "7500",
                        "sellingPrice": "6750",
                        "detailSection": "http://public.codesquad.kr/jk/storeapp/data/0221110ead70dfd455e40703bbdd6252.jpg"
-        }
-}]
+}
 ```
 
 ```json
-[{  
-     "dishDetail": {  
+{  
                        "dishId": "H4665",
                        "topImage":  "http://public.codesquad.kr/jk/storeapp/data/385f4106ac26f6e4fe7c640714f405a5.jpg",
                        "thumbImages": 
@@ -207,13 +198,11 @@ category = `main`
                        "normalPrice": "4600",
                        "sellingPrice": "",
                        "detailSection": "http://public.codesquad.kr/jk/storeapp/data/385f4106ac26f6e4fe7c640714f405a5.jpg"
-        }
-}]
+}
 ```
 
 ```json
-[{  
-     "dishDetail": {  
+{  
                        "dishId": "H1AA9",
                        "topImage":  "http://public.codesquad.kr/jk/storeapp/data/2455226945d52f5aefd51f35d663bb16.jpg",
                        "thumbImages": 
@@ -225,13 +214,11 @@ category = `main`
                        "normalPrice": "6900",
                        "sellingPrice": "6210",
                        "detailSection": "http://public.codesquad.kr/jk/storeapp/data/2455226945d52f5aefd51f35d663bb16.jpg"
-        }
-}]
+}
 ```
 
 ```json
-[{  
-     "dishDetail": {  
+{  
                        "dishId": "HEDFB",
                        "topImage":  "http://public.codesquad.kr/jk/storeapp/data/bc3b777115e8377a48c7bd762fe5fdc9.jpg",
                        "thumbImages": 
@@ -243,8 +230,7 @@ category = `main`
                        "normalPrice": "5000",
                        "sellingPrice": "",
                        "detailSection": "http://public.codesquad.kr/jk/storeapp/data/bc3b777115e8377a48c7bd762fe5fdc9.jpg"
-        }
-}]
+}
 ```
 
 
@@ -357,8 +343,7 @@ category = `soup`
 ### 상세페이지 조회
 
 ```json
-[{  
-     "dishDetail": {  
+{   
                        "dishId": "H72C3",
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/d1fccf125f0a78113d0e06cb888f2e74.jpg",
 	        			"thumbImages":"http://public.codesquad.kr/jk/storeapp/data/d1fccf125f0a78113d0e06cb888f2e74.jpg",
@@ -369,13 +354,11 @@ category = `soup`
                        "normalPrice": "15000",
                        "sellingPrice": "14200",
                        "detailSection": "http://public.codesquad.kr/jk/storeapp/data/d1fccf125f0a78113d0e06cb888f2e74.jpg"
-        }
-}]
+}
 ```
 
 ```json
-[{  
-     "dishDetail": {  
+{  
                        "dishId": "HA6EE",
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/c069bc32cb37727c59e1f0c2839311a0.jpg",
                        "thumbImages":"http://public.codesquad.kr/jk/storeapp/data/c069bc32cb37727c59e1f0c2839311a0.jpg",
@@ -386,13 +369,11 @@ category = `soup`
                        "normalPrice": "10000",
                        "sellingPrice": "",
                        "detailSection": "http://public.codesquad.kr/jk/storeapp/data/c069bc32cb37727c59e1f0c2839311a0.jpg"
-        }
-}]
+}
 ```
 
 ```json
-[{  
-     "dishDetail": {  
+{   
                        "dishId": "H8CD0",
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/f31fc3f5828c27ff60e4cf89a862d31c.jpg",
                        "thumbImages":"http://public.codesquad.kr/jk/storeapp/data/f31fc3f5828c27ff60e4cf89a862d31c.jpg",
@@ -403,12 +384,11 @@ category = `soup`
                        "normalPrice": "14000",
                        "sellingPrice": "",
                        "detailSection": "http://public.codesquad.kr/jk/storeapp/data/f31fc3f5828c27ff60e4cf89a862d31c.jpg"
-        }
-}]
+}
 ```
 
 ```json
-[{  
+{  
      "dishDetail": {  
                        "dishId": "HE2E9",
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/6edbb16da52708e8533b85fbf743f882.jpg",
@@ -420,13 +400,11 @@ category = `soup`
                        "normalPrice": "5500",
                        "sellingPrice": "4300",
                        "detailSection": "http://public.codesquad.kr/jk/storeapp/data/6edbb16da52708e8533b85fbf743f882.jpg"
-        }
-}]
+}
 ```
 
 ```json
-[{  
-     "dishDetail": {  
+{    
                        "dishId": "HAA47",
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/detail/HAA47/4e96f386d5a5c4459bc0ac6ffd0c1fce.jpg",
                        "thumbImages":
@@ -437,14 +415,12 @@ category = `soup`
                        "deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
                        "normalPrice": "19800",
                        "sellingPrice": "10000",
-                       "detailSection": "http://public.codesquad.kr/jk/storeapp/data/detail/HAA47/edd7a54096d6df1b8bc8b318cea0191c.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HAA47/fb8e6e21faa8284021c1b1c7a1ae1281.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HAA47/36a0566d2fb69a4bcea946727181836d.jpg"          
-        }
-}]
+                       "detailSection": "http://public.codesquad.kr/jk/storeapp/data/detail/HAA47/edd7a54096d6df1b8bc8b318cea0191c.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HAA47/fb8e6e21faa8284021c1b1c7a1ae1281.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/HAA47/36a0566d2fb69a4bcea946727181836d.jpg"   
+}
 ```
 
 ```json
-[{  
-     "dishDetail": {  
+{  
                        "dishId": "H3254",
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/ae571e13d18fd4f0f40d685d2c8fe8f1.jpg",
                        "thumbImages":"http://public.codesquad.kr/jk/storeapp/data/ae571e13d18fd4f0f40d685d2c8fe8f1.jpg",
@@ -455,13 +431,11 @@ category = `soup`
                        "normalPrice": "18000",
                        "sellingPrice": "14400",
                        "detailSection": "http://public.codesquad.kr/jk/storeapp/data/ae571e13d18fd4f0f40d685d2c8fe8f1.jpg"
-        }
-}]
+}
 ```
 
 ```json
-[{  
-     "dishDetail": {  
+{   
                        "dishId": "H26C7",
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/2ad963a9f63d371826748c852a0025c3.jpg",
          "thumbImages":
@@ -474,14 +448,12 @@ category = `soup`
                        "normalPrice": "5900",
                        "sellingPrice": "4400",
                        "detailSection": 
-"http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/3d67aabd2751620367e1d1ac3e3d7ef2.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/855b42b4e80162e6930f06aa80bd1272.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/1966de56cf138639d5d50d4bf2db8e72.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/b3dd54082745d1188f3a6e582e7cd993.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/4a6fd1fd1116c14aa6aef5e6851ab6a9.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/7e12275d669102d0269278a7c91ab49d.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/ab34ea3755f59a21662266eb62b7bc4b.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/b0a70ff59a3b5360b6246b507693c4d4.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/dc772923b4a2e053f1baf68fa28a48ee.jpg"     
-        }
-}]
+"http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/3d67aabd2751620367e1d1ac3e3d7ef2.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/855b42b4e80162e6930f06aa80bd1272.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/1966de56cf138639d5d50d4bf2db8e72.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/b3dd54082745d1188f3a6e582e7cd993.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/4a6fd1fd1116c14aa6aef5e6851ab6a9.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/7e12275d669102d0269278a7c91ab49d.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/ab34ea3755f59a21662266eb62b7bc4b.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/b0a70ff59a3b5360b6246b507693c4d4.jpg, http://public.codesquad.kr/jk/storeapp/data/detail/H26C7/dc772923b4a2e053f1baf68fa28a48ee.jpg" 
+}
 ```
 
 ```json
-[{  
-     "dishDetail": {  
+{   
                        "dishId": "HFFF9",
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/2416b58044d49f0d3a24256f8e76163b.jpg",
                        "thumbImages":"http://public.codesquad.kr/jk/storeapp/data/2416b58044d49f0d3a24256f8e76163b.jpg",
@@ -492,8 +464,7 @@ category = `soup`
                        "normalPrice": "7000",
                        "sellingPrice": "6300",
                        "detailSection": "http://public.codesquad.kr/jk/storeapp/data/2416b58044d49f0d3a24256f8e76163b.jpg"
-        }
-}]
+}
 ```
 
 ## 밑반찬 - 식탁을 풍성하게 하는 정갈한 밑반찬
@@ -601,8 +572,7 @@ category = `side`
 ### 상세페이지 조회
 
 ```json
-[{  
-     "dishDetail": {  
+{   
                        "dishId": "HBBCC",
                        "topImage": "https://image.greating.co.kr/IL/item/202012/23/B_F3C9E7C6B6864828BB5706A7867D49C2.jpg",
                        "thumbImages":"https://image.greating.co.kr/IL/item/202012/23/B_048130C3FCC9495E9769CE8D461C23BE.jpg,https://image.greating.co.kr/IL/item/202012/23/B_68C8CD7148134BA7A71D3C6625A0B091.jpg,https://image.greating.co.kr/IL/item/202012/23/B_54A2B37E9B894B2BB637AE9F919D5BBA.jpg",
@@ -613,13 +583,11 @@ category = `side`
                        "normalPrice": "6500",
                        "sellingPrice": "",
                        "detailSection":"https://image.greating.co.kr/IL/item/202102/01/0FE926B76EE9410B96E56A77B02CC075.png"
-        }
-}]
+}
 ```
 
 ```json
-[{  
-     "dishDetail": {  
+{  
                         "dishId": "H1939",
                        "topImage": "https://image.greating.co.kr/IL/item/202012/01/B_7429B7D25A194E4D9DA5CEE8C93FDD3D.jpg",
                        "thumbImages":"https://image.greating.co.kr/IL/item/202006/28/B_D4391775D6094B7BA72353B605BA19A4.png,https://image.greating.co.kr/IL/item/202006/28/B_6D557991DD574A349A957FAF25855751.jpg",
@@ -630,13 +598,11 @@ category = `side`
                        "normalPrice": "7400",
                        "sellingPrice": "",
                        "detailSection":"https://image.greating.co.kr/IL/item/202003/26/13F05BE48A1D45DE8D2A267D703F9778.jpg"
-        }
-}]
+}
 ```
 
 ```json
-[{  
-     "dishDetail": {  
+{   
                        "dishId": "H8EA5",
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/4cfd1954861ebd18b5b53e558a8e902e.jpg",
                        "thumbImages":"http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/202007/1594689092965.jpg,http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/201904/1554361235759.jpg",
@@ -647,13 +613,11 @@ category = `side`
                        "normalPrice": "4000",
                        "sellingPrice": "",
                        "detailSection":"http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/201904/1554361245704.jpg"
-        }
-}]
+}
 ```
 
 ```json
-[{  
-     "dishDetail": {  
+{  
                         "dishId": "H602F",
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/detail/H602F/c8c8045696b4692107ef28c8b445ca42.jpg",
                        "thumbImages":"http://public.codesquad.kr/jk/storeapp/data/detail/H602F/c8c8045696b4692107ef28c8b445ca42.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H602F/edc6bae2e2663f05b4e8eb5a2b95d68f.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H602F/c935f5913dc66b11ebceeef85485c438.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H602F/7c1e24867611394f04b37d05593e21ba.jpg",
@@ -664,13 +628,11 @@ category = `side`
                        "normalPrice": "3300",
                        "sellingPrice": "",
                        "detailSection":"http://public.codesquad.kr/jk/storeapp/data/detail/H602F/670e7deefe1d84a4f4e058655fbd4d7c.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H602F/1898cda038e92454395b8ffca8cd4393.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H602F/49516d302dad870fbdd75cf98a01eae4.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H602F/c1bb6fe4f72fcea27ea989ae48c61c86.jpg"
-        }
-}]
+}
 ```
 
 ```json
-[{  
-     "dishDetail": {  
+{  
                        "dishId": "H9F0B",
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/d0b5d2be962947d9534e2140d1b34b2d.jpg",
                        "thumbImages":"https://cdn.imweb.me/upload/S201811205bf3901253bba/7585ad1735dd7.jpg,https://cdn.imweb.me/upload/S201811205bf3901253bba/5c0233ee0a1c9.jpg",
@@ -680,14 +642,12 @@ category = `side`
                        "deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
                        "normalPrice": "7000",
                        "sellingPrice": "",
-                       "detailSection":"http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/202104/1617666438656.jpg"       
-        }
-}]
+                       "detailSection":"http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/202104/1617666438656.jpg"  
+}
 ```
 
 ```json
-[{  
-     "dishDetail": {  
+{    
                        "dishId": "H0FC6",
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/detail/H0FC6/43c38eeffa556554c9b06301eb3e85b2.jpg",
                        "thumbImages": "http://public.codesquad.kr/jk/storeapp/data/detail/H0FC6/43c38eeffa556554c9b06301eb3e85b2.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H0FC6/92f556b605c4a84813070d7214c4f336.jpg",
@@ -698,13 +658,11 @@ category = `side`
                        "normalPrice": "3900",
                        "sellingPrice": "",
                        "detailSection":"http://public.codesquad.kr/jk/storeapp/data/detail/H0FC6/341b8605fa224ec1808c4f169097d170.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H0FC6/0228d4cb660a3cca06952917bd024dcb.jpg,http://public.codesquad.kr/jk/storeapp/data/detail/H0FC6/e027227f61a93b6473e8c4bbd5c3de74.jpg"
-        }
-}]
+}
 ```
 
 ```json
-[{  
-     "dishDetail": {  
+{   
                        "dishId": "HCCFE",
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/757878b14ee5a8d5af905c154fc38f01.jpg",
                        "thumbImages":"http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/202009/1601272240210.jpg,http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/202009/1601272252211.jpg",
@@ -715,13 +673,11 @@ category = `side`
                        "normalPrice": "5800",
                        "sellingPrice": "",
                        "detailSection":"http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/202009/1601272269416.jpg"
-        }
-}]
+}
 ```
 
 ```json
-[{  
-     "dishDetail": {  
+{    
                        "dishId": "HB9C1",
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/043cf496f07899e7515f761e29d1ffa9.jpg",
                        "thumbImages":"http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/202007/1594964905193.jpg",
@@ -732,8 +688,7 @@ category = `side`
                        "normalPrice": "4500",
                        "sellingPrice": "",
                        "detailSection":"http://image.thebanchan.co.kr/upload/C00001/fckeditor/tempgoodsdesc/201901/1546906055641.jpg"
-        }
-}]
+}
 ```
 
 
