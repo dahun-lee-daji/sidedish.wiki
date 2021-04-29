@@ -39,8 +39,7 @@
 ```
 - 반찬 상세 조회
 ```
-[{  
-     "dishDetail": {  
+{  
                        "dishId": "H9881",
                        "topImage": "https://cdn.bmf.kr/_data/product/H9881/910a01a81c49cb75414edb759237501f.jpg",
                        "thumbImages":"https://cdn.bmf.kr/_data/product/H9881/910a01a81c49cb75414edb759237501f.jpg, 
@@ -54,8 +53,7 @@
                        "detailSection": "https://cdn.bmf.kr/_data/product/H9881/7fb1ddf1adeadc5410cecd79441f7b65.jpg, 
                                           https://cdn.bmf.kr/_data/product/H9881/cc2b4a61db410096db0e3c497096d63f.jpg"
                
-        }
-}]
+}
 ```																									
 - 반찬 주문  성공 시
 ```
