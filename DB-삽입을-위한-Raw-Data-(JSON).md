@@ -32,7 +32,7 @@ iOS단에 넘겨 주는 json 형식은 기존과 동일)
 		},
       {
         "id": "HDF73",
-        "mainImage": "",
+        "mainImage": "http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/0f95f44ea8e2e7930321def493753a48.jpg",
         "alt": "[빅마마의밥친구] 아삭 고소한 연근고기조림 250g",
         "deliveryType": "새벽배송,전국택배",
         "title": "[빅마마의밥친구] 아삭 고소한 연근고기조림 250g",
