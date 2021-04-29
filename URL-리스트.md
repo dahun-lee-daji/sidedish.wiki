@@ -40,19 +40,18 @@
 - 반찬 상세 조회
 ```
 {  
-                       "dishId": "H9881",
-                       "topImage": "https://cdn.bmf.kr/_data/product/H9881/910a01a81c49cb75414edb759237501f.jpg",
-                       "thumbImages":"https://cdn.bmf.kr/_data/product/H9881/910a01a81c49cb75414edb759237501f.jpg, 
-                                        https://cdn.bmf.kr/_data/product/H9881/b776c59544b516a184d1363c2c802789.jpg"
-                       "productDescription": "경상도 명물 요리 세 가지를 한 상에!",
-                       "point": "312원",
-                       "deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
-                       "deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
-                       "normalPrice"": "32,800",
-                       "sellingPrice": "24,000",
-                       "detailSection": "https://cdn.bmf.kr/_data/product/H9881/7fb1ddf1adeadc5410cecd79441f7b65.jpg, 
-                                          https://cdn.bmf.kr/_data/product/H9881/cc2b4a61db410096db0e3c497096d63f.jpg"
-               
+     "dishId": "H9881",
+     "topImage": "https://cdn.bmf.kr/_data/product/H9881/910a01a81c49cb75414edb759237501f.jpg",
+     "thumbImages":"https://cdn.bmf.kr/_data/product/H9881/910a01a81c49cb75414edb759237501f.jpg, 
+                   https://cdn.bmf.kr/_data/product/H9881/b776c59544b516a184d1363c2c802789.jpg"
+     "productDescription": "경상도 명물 요리 세 가지를 한 상에!",
+     "point": "312원",
+     "deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
+     "deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
+     "normalPrice"": "32,800",
+     "sellingPrice": "24,000",
+     "detailSection": "https://cdn.bmf.kr/_data/product/H9881/7fb1ddf1adeadc5410cecd79441f7b65.jpg, 
+                      https://cdn.bmf.kr/_data/product/H9881/cc2b4a61db410096db0e3c497096d63f.jpg"               
 }
 ```																									
 - 반찬 주문  성공 시
