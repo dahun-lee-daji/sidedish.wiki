@@ -389,7 +389,6 @@ category = `soup`
 
 ```json
 {  
-     "dishDetail": {  
                        "dishId": "HE2E9",
                        "topImage": "http://public.codesquad.kr/jk/storeapp/data/6edbb16da52708e8533b85fbf743f882.jpg",
                        "thumbImages":"http://public.codesquad.kr/jk/storeapp/data/6edbb16da52708e8533b85fbf743f882.jpg",
