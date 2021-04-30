@@ -1,1 +1,1 @@
-Welcome to the sidedish wiki!
+## 🎈 Welcome to the sidedish wiki!
