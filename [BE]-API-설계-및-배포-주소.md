@@ -9,7 +9,7 @@
 
 ### 예시 
 ex) 밑반찬 전체 조회 : GET http://3.35.220.240:8080/categories/side   
-ex) 밑반찬 상세 조회 : GET http://3.35.220.240:8080/dishes/반찬해쉬코드  
+ex) 반찬 상세 조회 : GET http://3.35.220.240:8080/dishes/반찬해쉬코드  
 ex) 반찬 주문 : PUT http://3.35.220.240:8080/dishes/반찬해쉬코드?count=주문수량  
 
 ## json 데이터 형태
