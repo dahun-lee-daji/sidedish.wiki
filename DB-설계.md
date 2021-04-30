@@ -2,6 +2,10 @@
 
 데이터베이스명은 `sidedish`로 한다.
 
+## 머릿 속 db 설계
+![real Erd](https://user-images.githubusercontent.com/73640185/116643631-7063f480-a9ac-11eb-88ec-9ccbb72bbb46.png)
+
+## 현실
 ![진짜 db](https://user-images.githubusercontent.com/73640185/115680883-f1106880-a38e-11eb-9ef2-2ac7b9caba8b.png)
 
 category : dish = 1 : N 관계.
