@@ -1,10 +1,16 @@
-## URL 리스트
-| 번호 | 기능 | 메서드 | url | 설명/리턴|사용 가능 여부|
-|:---:|:---:|:---:|:---:|:---:|:---:|
-|1| 카테고리별 반찬 목록 조회|GET|/categories/{main,soup,side}|JSON| X |
-|2| 상세 반찬 조회|GET|/dishes/{dish_id}|JSON| X |
-|3| 반찬 주문 하기|PUT|/dishes/{dish_id}?count={num}|상태코드+body에 메세지| X |
+## [BE] 💁‍♂️ 배포 주소 : [http://3.35.220.240:8080/](http://3.35.220.240:8080/)
 
+## URL 리스트
+| 번호 | 기능 | 메서드 | url | 설명/리턴 |
+|:---:|:---:|:---:|:---:|:---:|
+|1| 카테고리별 반찬 목록 조회|GET|/categories/{main,soup,side}|JSON|
+|2| 상세 반찬 조회|GET|/dishes/{dish_id}|JSON|
+|3| 반찬 주문 하기|PUT|/dishes/{dish_id}?count={num}|상태코드 + body에 메세지|
+
+### 예시 
+ex) 밑반찬 전체 조회 : GET http://3.35.220.240:8080/categories/side
+ex) 밑반찬 상세 조회 : GET http://3.35.220.240:8080/dishes/반찬 해쉬코드
+ex) 반찬 주문 : PUT http://3.35.220.240:8080/dishes/반찬 해쉬코드?count=주문수량
 
 ## json 데이터 형태
 - 카테고리 조회
